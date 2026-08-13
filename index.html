@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>中伊豆地区を紹介します！</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f7f5f0;
+      color: #333;
+    }
+    header {
+      background-color: #4a7c59;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 1rem;
+    }
+    h1 {
+      margin: 0 0 0.5rem 0;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 20px auto;
+      padding: 0 15px;
+      display: flex;
+      gap: 20px;
+    }
+    .main-content {
+      flex: 3;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .sidebar {
+      flex: 1;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .tabs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      padding: 10px 18px;
+      background-color: #e2ded0;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .tab-btn.active {
+      background-color: #4a7c59;
+      color: white;
+    }
+    .map-area {
+      width: 100%;
+      height: 400px;
+      background-color: #e8f0e6;
+      border: 2px dashed #4a7c59;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #666;
+      font-size: 1.1rem;
+    }
+    .spot-card {
+      border-bottom: 1px solid #eee;
+      padding: 10px 0;
+    }
+    .spot-card:last-child {
+      border-bottom: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>中伊豆地区を紹介します！</h1>
+    <p>旧中伊豆町の魅力を地図とリソースでつなぐポータルサイト</p>
+  </header>
+
+  <div class="container">
+    <!-- メインエリア -->
+    <main class="main-content">
+      <!-- カテゴリータブ -->
+      <div class="tabs">
+        <button class="tab-btn active">🍚 食事</button>
+        <button class="tab-btn">🛍️ お店</button>
+        <button class="tab-btn">🌲 遊び</button>
+        <button class="tab-btn">🚌 生活</button>
+        <button class="tab-btn">📷 風景</button>
+      </div>
+
+      <!-- 地図表示エリア（まずは枠組みから） -->
+      <div class="map-area">
+        <p>ここに中伊豆地区の地図画像を表示します</p>
+      </div>
+    </main>
+
+    <!-- サイドバー：最近追加されたスポット -->
+    <aside class="sidebar">
+      <h3>最近追加されたスポット</h3>
+      <div class="spot-card">
+        <strong>萬城の滝 食堂</strong><br>
+        <small>カテゴリー: 食事</small>
+      </div>
+      <div class="spot-card">
+        <strong>中伊豆行政サービスセンター前 バス停</strong><br>
+        <small>カテゴリー: 生活</small>
+      </div>
+    </aside>
+  </div>
+
+</body>
+</html>
