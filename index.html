@@ -18,14 +18,14 @@
       background-color: #4a7c59;
       color: white;
       text-align: center;
-      padding: 1rem 1rem; /* 1.5rem → 1rem に変更（2/3） */
+      padding: 1rem 1rem;
     }
     header h1 {
-      margin: 0 0 0.3rem 0; /* 見出しの上下余白をスリム化 */
+      margin: 0 0 0.3rem 0;
       font-size: 1.8rem;
     }
     header p {
-      margin: 0; /* 説明文の余白を縮小 */
+      margin: 0;
       font-size: 0.95rem;
     }
 
@@ -83,28 +83,28 @@
       display: block;
     }
 
-    /* 地図上のピン */
+    /* 地図上のピン（幅と高さを24px➔12pxに変更） */
     .pin {
       position: absolute;
-      width: 24px;
-      height: 24px;
+      width: 12px;
+      height: 12px;
       background-color: #e63946;
-      border: 2px solid white;
+      border: 1.5px solid white;
       border-radius: 50%;
       cursor: pointer;
       transform: translate(-50%, -50%);
-      box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+      box-shadow: 0 2px 4px rgba(0,0,0,0.3);
       transition: transform 0.2s;
     }
     .pin:hover {
-      transform: translate(-50%, -50%) scale(1.3);
+      transform: translate(-50%, -50%) scale(1.5);
     }
 
     /* ポップアップ（ツールチップ） */
     .popup {
       display: none;
       position: absolute;
-      bottom: 30px;
+      bottom: 20px;
       left: 50%;
       transform: translateX(-50%);
       background-color: rgba(0, 0, 0, 0.85);
